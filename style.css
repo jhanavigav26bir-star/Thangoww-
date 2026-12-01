@@ -1,0 +1,173 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #fff0f5;
+    color: #71364f;
+    text-align: center;
+}
+
+/* Header */
+
+header {
+    background: linear-gradient(135deg, #ff8fab, #ffb6c1);
+    padding: 35px 15px;
+    color: white;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+/* Home Section */
+
+.home {
+    padding: 60px 20px;
+    background: #ffe4ec;
+}
+
+.home h2 {
+    color: #d63384;
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.home p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin: 15px auto;
+}
+
+/* Button */
+
+button {
+    background: #ff4f87;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #d63384;
+    transform: scale(1.05);
+}
+
+/* Gallery */
+
+.gallery {
+    padding: 50px 20px;
+}
+
+.gallery h2 {
+    color: #d63384;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.gallery > p {
+    margin-bottom: 30px;
+}
+
+.photos {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.photo {
+    background: white;
+    padding: 12px;
+    border-radius: 18px;
+    box-shadow: 0 5px 15px #e8a1b5;
+    transition: 0.3s;
+}
+
+.photo:hover {
+    transform: translateY(-8px);
+}
+
+.photo img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.photo p {
+    padding: 15px 5px;
+    color: #d63384;
+    font-weight: bold;
+}
+
+/* Love Message */
+
+.message {
+    background: #ffd6e3;
+    padding: 50px 25px;
+}
+
+.message h2 {
+    color: #c2185b;
+    margin-bottom: 20px;
+}
+
+.message p {
+    max-width: 650px;
+    margin: auto;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.message h3 {
+    margin-top: 25px;
+    color: #d63384;
+}
+
+/* Footer */
+
+footer {
+    background: #ff8fab;
+    color: white;
+    padding: 25px;
+    line-height: 2;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .home h2,
+    .gallery h2 {
+        font-size: 23px;
+    }
+
+    .photos {
+        grid-template-columns: 1fr;
+    }
+
+    .photo img {
+        height: 300px;
+    }
+}
